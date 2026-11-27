@@ -1,10 +1,4 @@
 {
-  "ai21.jamba-1-5-large-v1:0": {
-    "last_changed": "2026-06-20"
-  },
-  "ai21.jamba-1-5-mini-v1:0": {
-    "last_changed": "2026-06-20"
-  },
   "amazon.nova-2-5-sonic": {
     "last_changed": "2026-10-06"
   },
@@ -436,6 +430,14 @@
   },
   "zai.glm-5.3": {
     "last_changed": "2026-10-07"
+  },
+  "ai21.jamba-1-5-large-v1:0": {
+    "last_changed": "2026-06-20",
+    "deleted": "2026-11-27"
+  },
+  "ai21.jamba-1-5-mini-v1:0": {
+    "last_changed": "2026-06-20",
+    "deleted": "2026-11-27"
   },
   "amazon.nova-canvas-v1:0": {
     "last_changed": "2026-06-20",

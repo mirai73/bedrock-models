@@ -1415,48 +1415,6 @@
     "customizationsSupported": [],
     "runtime_supported": true
   },
-  "anthropic.claude-3-haiku-20240307-v1:0": {
-    "regions": [
-      "ca-central-1"
-    ],
-    "inference_types": {
-      "ca-central-1": [
-        "ON_DEMAND"
-      ]
-    },
-    "model_lifecycle_status": "LEGACY",
-    "inputModalities": [
-      "IMAGE",
-      "TEXT"
-    ],
-    "outputModalities": [
-      "TEXT"
-    ],
-    "responseStreamingSupported": true,
-    "customizationsSupported": [],
-    "runtime_supported": true
-  },
-  "anthropic.claude-3-sonnet-20240229-v1:0": {
-    "regions": [
-      "ca-central-1"
-    ],
-    "inference_types": {
-      "ca-central-1": [
-        "ON_DEMAND"
-      ]
-    },
-    "model_lifecycle_status": "LEGACY",
-    "inputModalities": [
-      "IMAGE",
-      "TEXT"
-    ],
-    "outputModalities": [
-      "TEXT"
-    ],
-    "responseStreamingSupported": true,
-    "customizationsSupported": [],
-    "runtime_supported": true
-  },
   "anthropic.claude-fable-5": {
     "regions": [
       "af-south-1",

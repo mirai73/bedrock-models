@@ -217,6 +217,8 @@ class MantleModels:
     OPENAI_GPT_5_6_TERRA = BedrockModel("openai.gpt-5.6-terra")
     OPENAI_GPT_6_1_SOL = BedrockModel("openai.gpt-6.1-sol")
     OPENAI_GPT_6_1_TERRA = BedrockModel("openai.gpt-6.1-terra")
+    OPENAI_GPT_6_2_ASTRA = BedrockModel("openai.gpt-6.2-astra")
+    OPENAI_GPT_6_2_SOL = BedrockModel("openai.gpt-6.2-sol")
     OPENAI_GPT_6_ASTRA = BedrockModel("openai.gpt-6-astra")
     OPENAI_GPT_6_LUNA = BedrockModel("openai.gpt-6-luna")
     OPENAI_GPT_6_SOL = BedrockModel("openai.gpt-6-sol")

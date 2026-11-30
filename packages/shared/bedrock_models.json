@@ -12517,6 +12517,7 @@
       ],
       "us-east-1": [
         "GLOBAL",
+        "ON_DEMAND",
         "US"
       ],
       "us-east-2": [
@@ -12610,7 +12611,14 @@
           "us-west-2"
         ]
       }
-    }
+    },
+    "mantle_supported_regions": [
+      "us-east-1"
+    ],
+    "mantle_apis": [
+      "completions",
+      "responses"
+    ]
   },
   "openai.gpt-6.2-sol": {
     "regions": [
@@ -12732,6 +12740,7 @@
       ],
       "us-east-1": [
         "GLOBAL",
+        "ON_DEMAND",
         "US"
       ],
       "us-east-2": [
@@ -12825,7 +12834,14 @@
           "us-west-2"
         ]
       }
-    }
+    },
+    "mantle_supported_regions": [
+      "us-east-1"
+    ],
+    "mantle_apis": [
+      "completions",
+      "responses"
+    ]
   },
   "openai.gpt-oss-120b": {
     "regions": [

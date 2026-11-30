@@ -188,6 +188,8 @@ class MantleModels:
     OPENAI_GPT_5_6_TERRA: Final[BedrockModel]
     OPENAI_GPT_6_1_SOL: Final[BedrockModel]
     OPENAI_GPT_6_1_TERRA: Final[BedrockModel]
+    OPENAI_GPT_6_2_ASTRA: Final[BedrockModel]
+    OPENAI_GPT_6_2_SOL: Final[BedrockModel]
     OPENAI_GPT_6_ASTRA: Final[BedrockModel]
     OPENAI_GPT_6_LUNA: Final[BedrockModel]
     OPENAI_GPT_6_SOL: Final[BedrockModel]

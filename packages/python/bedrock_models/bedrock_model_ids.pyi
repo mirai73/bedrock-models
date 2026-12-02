@@ -6,6 +6,7 @@ class BedrockModel(str):
 
 class Models:
 
+    AMAZON_ERGO_1_0: Final[BedrockModel]
     AMAZON_NOVA_2_5_SONIC: Final[BedrockModel]
     AMAZON_NOVA_2_LITE: Final[BedrockModel]
     AMAZON_NOVA_2_MULTIMODAL_EMBEDDINGS: Final[BedrockModel]
@@ -214,6 +215,7 @@ class MantleModels:
 
 class RuntimeModels:
 
+    AMAZON_ERGO_1_0: Final[BedrockModel]
     AMAZON_NOVA_2_5_SONIC: Final[BedrockModel]
     AMAZON_NOVA_2_LITE: Final[BedrockModel]
     AMAZON_NOVA_2_MULTIMODAL_EMBEDDINGS: Final[BedrockModel]

@@ -27,6 +27,7 @@ export class BedrockModel extends String {
  * Model IDs for Models.
  */
 export const Models = {
+  AMAZON_ERGO_1_0: new BedrockModel('amazon.ergo-1.0'),
   AMAZON_NOVA_2_5_SONIC: new BedrockModel('amazon.nova-2-5-sonic'),
   AMAZON_NOVA_2_LITE: new BedrockModel('amazon.nova-2-lite-v1:0'),
   AMAZON_NOVA_2_MULTIMODAL_EMBEDDINGS: new BedrockModel('amazon.nova-2-multimodal-embeddings-v1:0'),
@@ -241,6 +242,7 @@ export const MantleModels = {
  * Model IDs for RuntimeModels.
  */
 export const RuntimeModels = {
+  AMAZON_ERGO_1_0: new BedrockModel('amazon.ergo-1.0'),
   AMAZON_NOVA_2_5_SONIC: new BedrockModel('amazon.nova-2-5-sonic'),
   AMAZON_NOVA_2_LITE: new BedrockModel('amazon.nova-2-lite-v1:0'),
   AMAZON_NOVA_2_MULTIMODAL_EMBEDDINGS: new BedrockModel('amazon.nova-2-multimodal-embeddings-v1:0'),

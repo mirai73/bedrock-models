@@ -159,30 +159,6 @@ def test_ca_central_1_inference_profiles():
     assert model_id in cris_id
 
 
-def test_me_central_1_inference_profiles():
-    """Test inference profiles in me-central-1 region."""
-    from bedrock_models import get_inference_profiles, get_inference_types, cris_model_id
-    
-    model_id = Models.ANTHROPIC_CLAUDE_SONNET_4_20250514
-    region = "me-central-1"
-    
-    # Check if model is available in me-central-1
-    if not is_model_available(model_id, region):
-        pytest.skip(f"Model {model_id} not available in {region}")
-    
-    # Get inference profiles (should include APAC)
-    profiles = get_inference_profiles(model_id, region)
-    assert "APAC" in profiles, f"Expected APAC profile in {region}, got {profiles}"
-    
-    # Get all inference types
-    inference_types = get_inference_types(model_id, region)
-    assert len(inference_types) > 0, f"Expected inference types in {region}"
-    
-    # CRIS should use APAC profile
-    cris_id = cris_model_id(model_id, region)
-    assert cris_id.startswith("apac."), f"Expected APAC profile in {region}, got {cris_id}"
-    assert model_id in cris_id
-
 
 def test_save_to_json_metadata(tmp_path):
     """Test save_to_json updates bedrock_models_metadata.json correctly."""

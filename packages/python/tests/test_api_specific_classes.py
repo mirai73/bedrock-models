@@ -13,6 +13,6 @@ def test_api_specific_classes_existence():
     assert RuntimeModels.AMAZON_NOVA_2_LITE == "amazon.nova-2-lite-v1:0"
 
 def test_separation_logic():
-    # AI21_JAMBA_1_5_LARGE is supported by runtime but not mantle
-    assert hasattr(RuntimeModels, "AI21_JAMBA_1_5_LARGE")
-    assert not hasattr(MantleModels, "AI21_JAMBA_1_5_LARGE")
+    # AMAZON_NOVA_PRO is supported by runtime but not mantle
+    assert hasattr(RuntimeModels, "AMAZON_NOVA_PRO")
+    assert not hasattr(MantleModels, "AMAZON_NOVA_PRO")

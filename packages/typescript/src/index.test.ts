@@ -67,7 +67,7 @@ describe('Bedrock Models Library', () => {
 
   test('globalModelId should throw if not supported', () => {
      // A model that we know does NOT support global profiles in a specific region
-     const modelWithNoGlobal = Models.AI21_JAMBA_1_5_LARGE;
+     const modelWithNoGlobal = Models.AMAZON_NOVA_PRO;
      expect(() => globalModelId(modelWithNoGlobal, 'us-east-1')).toThrow('does not support global');
   });
 
@@ -78,7 +78,7 @@ describe('Bedrock Models Library', () => {
     expect(RuntimeModels.AMAZON_NOVA_2_LITE).toBeDefined();
     expect(typeof RuntimeModels.AMAZON_NOVA_2_LITE.toString()).toBe('string');
 
-    expect(RuntimeModels.AI21_JAMBA_1_5_LARGE).toBeDefined();
-    expect((MantleModels as any).AI21_JAMBA_1_5_LARGE).toBeUndefined();
+    expect(RuntimeModels.AMAZON_NOVA_PRO).toBeDefined();
+    expect((MantleModels as any).AMAZON_NOVA_PRO).toBeUndefined();
   });
 });

@@ -881,8 +881,8 @@ function RecentReleasesSection() {
         setLoading(true);
         setError(null);
         try {
-            const cacheKey = 'github_releases_cache_v2';
-            const cacheTimeKey = 'github_releases_cache_time_v2';
+            const cacheKey = 'github_releases_cache_v3';
+            const cacheTimeKey = 'github_releases_cache_time_v3';
             const oneHour = 60 * 60 * 1000;
             const now = Date.now();
             
@@ -908,7 +908,7 @@ function RecentReleasesSection() {
                 
                 processedReleases = {};
                 releasesList.forEach(release => {
-                    const dateStr = release.published_at.substring(0, 10);
+                    const dateStr = (release.created_at || release.published_at).substring(0, 10);
                     if (!processedReleases[dateStr]) {
                         processedReleases[dateStr] = [];
                     }
@@ -945,7 +945,7 @@ function RecentReleasesSection() {
             console.error('Failed to load release notes live:', err);
             setError('Failed to fetch release notes from GitHub API. You may be offline or rate-limited.');
             
-            const cachedData = localStorage.getItem('github_releases_cache_v2');
+            const cachedData = localStorage.getItem('github_releases_cache_v3');
             if (cachedData) {
                 try {
                     const fallbackReleases = JSON.parse(cachedData);

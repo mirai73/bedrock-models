@@ -25,7 +25,6 @@ class Models:
     ANTHROPIC_CLAUDE_HAIKU_4_5_20251001: Final[BedrockModel]
     ANTHROPIC_CLAUDE_HAIKU_5_5: Final[BedrockModel]
     ANTHROPIC_CLAUDE_MULBERRY_TRN2_208K_20251001: Final[BedrockModel]
-    ANTHROPIC_CLAUDE_OPUS_4_5_20251101: Final[BedrockModel]
     ANTHROPIC_CLAUDE_OPUS_4_6: Final[BedrockModel]
     ANTHROPIC_CLAUDE_OPUS_4_7: Final[BedrockModel]
     ANTHROPIC_CLAUDE_OPUS_4_8: Final[BedrockModel]
@@ -127,6 +126,7 @@ class Models:
     ZAI_GLM_5_3: Final[BedrockModel]
     ZAI_GLM_5_4: Final[BedrockModel]
     ANTHROPIC_CLAUDE_OPUS_4_1_20250805: Final[BedrockModel]  # deprecated: Model 'anthropic.claude-opus-4-1-20250805-v1:0' has LEGACY status
+    ANTHROPIC_CLAUDE_OPUS_4_5_20251101: Final[BedrockModel]  # deprecated: Model 'anthropic.claude-opus-4-5-20251101-v1:0' has LEGACY status
     ANTHROPIC_CLAUDE_SONNET_4_5_20250929: Final[BedrockModel]  # deprecated: Model 'anthropic.claude-sonnet-4-5-20250929-v1:0' has LEGACY status
     DEEPSEEK_R1: Final[BedrockModel]  # deprecated: Model 'deepseek.r1-v1:0' has LEGACY status
     META_LLAMA3_1_70B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'meta.llama3-1-70b-instruct-v1:0' has LEGACY status
@@ -233,7 +233,6 @@ class RuntimeModels:
     ANTHROPIC_CLAUDE_FABLE_5_2: Final[BedrockModel]
     ANTHROPIC_CLAUDE_HAIKU_4_5_20251001: Final[BedrockModel]
     ANTHROPIC_CLAUDE_HAIKU_5_5: Final[BedrockModel]
-    ANTHROPIC_CLAUDE_OPUS_4_5_20251101: Final[BedrockModel]
     ANTHROPIC_CLAUDE_OPUS_4_6: Final[BedrockModel]
     ANTHROPIC_CLAUDE_OPUS_4_7: Final[BedrockModel]
     ANTHROPIC_CLAUDE_OPUS_4_8: Final[BedrockModel]
@@ -322,6 +321,7 @@ class RuntimeModels:
     ZAI_GLM_5_3: Final[BedrockModel]
     ZAI_GLM_5_4: Final[BedrockModel]
     ANTHROPIC_CLAUDE_OPUS_4_1_20250805: Final[BedrockModel]  # deprecated: Model 'anthropic.claude-opus-4-1-20250805-v1:0' has LEGACY status
+    ANTHROPIC_CLAUDE_OPUS_4_5_20251101: Final[BedrockModel]  # deprecated: Model 'anthropic.claude-opus-4-5-20251101-v1:0' has LEGACY status
     ANTHROPIC_CLAUDE_SONNET_4_5_20250929: Final[BedrockModel]  # deprecated: Model 'anthropic.claude-sonnet-4-5-20250929-v1:0' has LEGACY status
     DEEPSEEK_R1: Final[BedrockModel]  # deprecated: Model 'deepseek.r1-v1:0' has LEGACY status
     META_LLAMA3_1_70B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'meta.llama3-1-70b-instruct-v1:0' has LEGACY status

@@ -278,6 +278,9 @@
   "openai.gpt-6.2-sol": {
     "last_changed": "2026-11-30"
   },
+  "openai.gpt-6.3-astra": {
+    "last_changed": "2026-12-12"
+  },
   "openai.gpt-oss-120b": {
     "last_changed": "2026-11-06"
   },

@@ -4716,7 +4716,8 @@
         "JP"
       ],
       "ap-northeast-2": [
-        "GLOBAL"
+        "GLOBAL",
+        "ON_DEMAND"
       ],
       "ap-northeast-3": [
         "GLOBAL",

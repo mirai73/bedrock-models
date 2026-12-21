@@ -51,7 +51,6 @@ class Models:
     ANTHROPIC_CLAUDE_HAIKU_4_5 = BedrockModel("anthropic.claude-haiku-4-5")
     ANTHROPIC_CLAUDE_HAIKU_4_5_20251001 = BedrockModel("anthropic.claude-haiku-4-5-20251001-v1:0")
     ANTHROPIC_CLAUDE_HAIKU_5_5 = BedrockModel("anthropic.claude-haiku-5-5")
-    ANTHROPIC_CLAUDE_MULBERRY_TRN2_208K_20251001 = BedrockModel("anthropic.claude-mulberry-trn2-208k-20251001")
     ANTHROPIC_CLAUDE_OPUS_4_6 = BedrockModel("anthropic.claude-opus-4-6-v1")
     ANTHROPIC_CLAUDE_OPUS_4_7 = BedrockModel("anthropic.claude-opus-4-7")
     ANTHROPIC_CLAUDE_OPUS_4_8 = BedrockModel("anthropic.claude-opus-4-8")
@@ -180,7 +179,6 @@ class MantleModels:
 
     ANTHROPIC_CLAUDE_FABLE_5 = BedrockModel("anthropic.claude-fable-5")
     ANTHROPIC_CLAUDE_HAIKU_4_5 = BedrockModel("anthropic.claude-haiku-4-5")
-    ANTHROPIC_CLAUDE_MULBERRY_TRN2_208K_20251001 = BedrockModel("anthropic.claude-mulberry-trn2-208k-20251001")
     ANTHROPIC_CLAUDE_OPUS_4_7 = BedrockModel("anthropic.claude-opus-4-7")
     ANTHROPIC_CLAUDE_OPUS_4_8 = BedrockModel("anthropic.claude-opus-4-8")
     ANTHROPIC_CLAUDE_OPUS_5 = BedrockModel("anthropic.claude-opus-5")

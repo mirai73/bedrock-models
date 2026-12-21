@@ -56,9 +56,6 @@
   "anthropic.claude-haiku-5-5": {
     "last_changed": "2026-12-16"
   },
-  "anthropic.claude-mulberry-trn2-208k-20251001": {
-    "last_changed": "2026-10-01"
-  },
   "anthropic.claude-opus-4-1-20250805-v1:0": {
     "last_changed": "2026-07-09"
   },
@@ -493,6 +490,10 @@
   "anthropic.claude-fern-trn2-1024k": {
     "last_changed": "2026-08-30",
     "deleted": "2026-09-03"
+  },
+  "anthropic.claude-mulberry-trn2-208k-20251001": {
+    "last_changed": "2026-10-01",
+    "deleted": "2026-12-21"
   },
   "anthropic.claude-opus-4-6": {
     "last_changed": "2026-08-30",

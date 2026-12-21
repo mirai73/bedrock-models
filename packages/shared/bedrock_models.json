@@ -3003,31 +3003,6 @@
       }
     }
   },
-  "anthropic.claude-mulberry-trn2-208k-20251001": {
-    "regions": [
-      "ap-south-1"
-    ],
-    "inference_types": {
-      "ap-south-1": [
-        "ON_DEMAND"
-      ]
-    },
-    "model_lifecycle_status": "ACTIVE",
-    "inputModalities": [
-      "TEXT"
-    ],
-    "outputModalities": [
-      "TEXT"
-    ],
-    "responseStreamingSupported": true,
-    "customizationsSupported": [],
-    "mantle_supported_regions": [
-      "ap-south-1"
-    ],
-    "mantle_apis": [
-      "messages"
-    ]
-  },
   "anthropic.claude-opus-4-1-20250805-v1:0": {
     "regions": [
       "us-east-1",

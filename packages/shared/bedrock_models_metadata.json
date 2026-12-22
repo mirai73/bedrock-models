@@ -77,6 +77,9 @@
   "anthropic.claude-opus-5-5": {
     "last_changed": "2026-12-19"
   },
+  "anthropic.claude-opus-5-6": {
+    "last_changed": "2026-12-22"
+  },
   "anthropic.claude-sonnet-4-5-20250929-v1:0": {
     "last_changed": "2026-10-10"
   },
@@ -88,6 +91,9 @@
   },
   "anthropic.claude-sonnet-5-5": {
     "last_changed": "2026-12-15"
+  },
+  "anthropic.claude-sonnet-5-6": {
+    "last_changed": "2026-12-22"
   },
   "cohere.embed-english-v3": {
     "last_changed": "2026-06-20"

@@ -389,9 +389,6 @@
   "stability.stable-style-transfer-v1:0": {
     "last_changed": "2026-06-20"
   },
-  "twelvelabs.marengo-embed-2-7-v1:0": {
-    "last_changed": "2026-12-01"
-  },
   "twelvelabs.marengo-embed-3-0-v1:0": {
     "last_changed": "2026-10-15"
   },
@@ -536,5 +533,9 @@
   "meta.llama3-2-90b-instruct-v1:0": {
     "last_changed": "2026-06-20",
     "deleted": "2026-07-08"
+  },
+  "twelvelabs.marengo-embed-2-7-v1:0": {
+    "last_changed": "2026-12-01",
+    "deleted": "2026-12-25"
   }
 }

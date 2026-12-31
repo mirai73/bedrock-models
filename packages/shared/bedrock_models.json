@@ -9756,7 +9756,7 @@
         "ON_DEMAND"
       ]
     },
-    "model_lifecycle_status": "ACTIVE",
+    "model_lifecycle_status": "LEGACY",
     "inputModalities": [
       "TEXT"
     ],
@@ -15475,7 +15475,7 @@
         "US"
       ]
     },
-    "model_lifecycle_status": "ACTIVE",
+    "model_lifecycle_status": "LEGACY",
     "inputModalities": [
       "IMAGE",
       "TEXT"
@@ -15523,7 +15523,7 @@
         "US"
       ]
     },
-    "model_lifecycle_status": "ACTIVE",
+    "model_lifecycle_status": "LEGACY",
     "inputModalities": [
       "IMAGE",
       "TEXT"
@@ -15571,7 +15571,7 @@
         "US"
       ]
     },
-    "model_lifecycle_status": "ACTIVE",
+    "model_lifecycle_status": "LEGACY",
     "inputModalities": [
       "IMAGE",
       "TEXT"
@@ -15619,7 +15619,7 @@
         "US"
       ]
     },
-    "model_lifecycle_status": "ACTIVE",
+    "model_lifecycle_status": "LEGACY",
     "inputModalities": [
       "IMAGE",
       "TEXT"
@@ -15667,7 +15667,7 @@
         "US"
       ]
     },
-    "model_lifecycle_status": "ACTIVE",
+    "model_lifecycle_status": "LEGACY",
     "inputModalities": [
       "IMAGE",
       "TEXT"
@@ -15735,7 +15735,7 @@
         "US"
       ]
     },
-    "model_lifecycle_status": "ACTIVE",
+    "model_lifecycle_status": "LEGACY",
     "inputModalities": [
       "IMAGE",
       "TEXT"
@@ -15783,7 +15783,7 @@
         "US"
       ]
     },
-    "model_lifecycle_status": "ACTIVE",
+    "model_lifecycle_status": "LEGACY",
     "inputModalities": [
       "IMAGE",
       "TEXT"
@@ -15831,7 +15831,7 @@
         "US"
       ]
     },
-    "model_lifecycle_status": "ACTIVE",
+    "model_lifecycle_status": "LEGACY",
     "inputModalities": [
       "IMAGE",
       "TEXT"
@@ -15879,7 +15879,7 @@
         "US"
       ]
     },
-    "model_lifecycle_status": "ACTIVE",
+    "model_lifecycle_status": "LEGACY",
     "inputModalities": [
       "IMAGE",
       "TEXT"
@@ -15927,7 +15927,7 @@
         "US"
       ]
     },
-    "model_lifecycle_status": "ACTIVE",
+    "model_lifecycle_status": "LEGACY",
     "inputModalities": [
       "IMAGE",
       "TEXT"
@@ -15975,7 +15975,7 @@
         "US"
       ]
     },
-    "model_lifecycle_status": "ACTIVE",
+    "model_lifecycle_status": "LEGACY",
     "inputModalities": [
       "IMAGE",
       "TEXT"
@@ -16043,7 +16043,7 @@
         "US"
       ]
     },
-    "model_lifecycle_status": "ACTIVE",
+    "model_lifecycle_status": "LEGACY",
     "inputModalities": [
       "IMAGE",
       "TEXT"
@@ -16091,7 +16091,7 @@
         "US"
       ]
     },
-    "model_lifecycle_status": "ACTIVE",
+    "model_lifecycle_status": "LEGACY",
     "inputModalities": [
       "IMAGE",
       "TEXT"

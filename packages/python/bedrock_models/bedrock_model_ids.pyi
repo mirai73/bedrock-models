@@ -67,7 +67,6 @@ class Models:
     MOONSHOTAI_KIMI_K2_THINKING: Final[BedrockModel]
     MOONSHOTAI_KIMI_K3: Final[BedrockModel]
     MOONSHOTAI_KIMI_K3_1: Final[BedrockModel]
-    MOONSHOT_KIMI_K2_THINKING: Final[BedrockModel]
     NVIDIA_NEMOTRON_NANO_12B: Final[BedrockModel]
     NVIDIA_NEMOTRON_NANO_3_30B: Final[BedrockModel]
     NVIDIA_NEMOTRON_NANO_9B: Final[BedrockModel]
@@ -102,19 +101,6 @@ class Models:
     QWEN_QWEN3_NEXT_80B_A3B_INSTRUCT: Final[BedrockModel]
     QWEN_QWEN3_VL_235B_A22B: Final[BedrockModel]
     QWEN_QWEN3_VL_235B_A22B_INSTRUCT: Final[BedrockModel]
-    STABILITY_STABLE_CONSERVATIVE_UPSCALE: Final[BedrockModel]
-    STABILITY_STABLE_CREATIVE_UPSCALE: Final[BedrockModel]
-    STABILITY_STABLE_FAST_UPSCALE: Final[BedrockModel]
-    STABILITY_STABLE_IMAGE_CONTROL_SKETCH: Final[BedrockModel]
-    STABILITY_STABLE_IMAGE_CONTROL_STRUCTURE: Final[BedrockModel]
-    STABILITY_STABLE_IMAGE_ERASE_OBJECT: Final[BedrockModel]
-    STABILITY_STABLE_IMAGE_INPAINT: Final[BedrockModel]
-    STABILITY_STABLE_IMAGE_REMOVE_BACKGROUND: Final[BedrockModel]
-    STABILITY_STABLE_IMAGE_SEARCH_RECOLOR: Final[BedrockModel]
-    STABILITY_STABLE_IMAGE_SEARCH_REPLACE: Final[BedrockModel]
-    STABILITY_STABLE_IMAGE_STYLE_GUIDE: Final[BedrockModel]
-    STABILITY_STABLE_OUTPAINT: Final[BedrockModel]
-    STABILITY_STABLE_STYLE_TRANSFER: Final[BedrockModel]
     TWELVELABS_PEGASUS_1_5: Final[BedrockModel]
     WRITER_PALMYRA_VISION_7B: Final[BedrockModel]
     XAI_GROK_4_3: Final[BedrockModel]
@@ -139,9 +125,23 @@ class Models:
     META_LLAMA4_SCOUT_17B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'meta.llama4-scout-17b-instruct-v1:0' has LEGACY status
     MISTRAL_MISTRAL_7B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'mistral.mistral-7b-instruct-v0:2' has LEGACY status
     MISTRAL_MIXTRAL_8X7B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'mistral.mixtral-8x7b-instruct-v0:1' has LEGACY status
+    MOONSHOT_KIMI_K2_THINKING: Final[BedrockModel]  # deprecated: Model 'moonshot.kimi-k2-thinking' has LEGACY status
     STABILITY_SD3_5_LARGE: Final[BedrockModel]  # deprecated: Model 'stability.sd3-5-large-v1:0' has LEGACY status
+    STABILITY_STABLE_CONSERVATIVE_UPSCALE: Final[BedrockModel]  # deprecated: Model 'stability.stable-conservative-upscale-v1:0' has LEGACY status
+    STABILITY_STABLE_CREATIVE_UPSCALE: Final[BedrockModel]  # deprecated: Model 'stability.stable-creative-upscale-v1:0' has LEGACY status
+    STABILITY_STABLE_FAST_UPSCALE: Final[BedrockModel]  # deprecated: Model 'stability.stable-fast-upscale-v1:0' has LEGACY status
+    STABILITY_STABLE_IMAGE_CONTROL_SKETCH: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-control-sketch-v1:0' has LEGACY status
+    STABILITY_STABLE_IMAGE_CONTROL_STRUCTURE: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-control-structure-v1:0' has LEGACY status
     STABILITY_STABLE_IMAGE_CORE: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-core-v1:1' has LEGACY status
+    STABILITY_STABLE_IMAGE_ERASE_OBJECT: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-erase-object-v1:0' has LEGACY status
+    STABILITY_STABLE_IMAGE_INPAINT: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-inpaint-v1:0' has LEGACY status
+    STABILITY_STABLE_IMAGE_REMOVE_BACKGROUND: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-remove-background-v1:0' has LEGACY status
+    STABILITY_STABLE_IMAGE_SEARCH_RECOLOR: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-search-recolor-v1:0' has LEGACY status
+    STABILITY_STABLE_IMAGE_SEARCH_REPLACE: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-search-replace-v1:0' has LEGACY status
+    STABILITY_STABLE_IMAGE_STYLE_GUIDE: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-style-guide-v1:0' has LEGACY status
     STABILITY_STABLE_IMAGE_ULTRA: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-ultra-v1:1' has LEGACY status
+    STABILITY_STABLE_OUTPAINT: Final[BedrockModel]  # deprecated: Model 'stability.stable-outpaint-v1:0' has LEGACY status
+    STABILITY_STABLE_STYLE_TRANSFER: Final[BedrockModel]  # deprecated: Model 'stability.stable-style-transfer-v1:0' has LEGACY status
     TWELVELABS_MARENGO_EMBED_3_0: Final[BedrockModel]  # deprecated: Model 'twelvelabs.marengo-embed-3-0-v1:0' has LEGACY status
     TWELVELABS_PEGASUS_1_2: Final[BedrockModel]  # deprecated: Model 'twelvelabs.pegasus-1-2-v1:0' has LEGACY status
     WRITER_PALMYRA_X4: Final[BedrockModel]  # deprecated: Model 'writer.palmyra-x4-v1:0' has LEGACY status
@@ -272,7 +272,6 @@ class RuntimeModels:
     MOONSHOTAI_KIMI_K2_5: Final[BedrockModel]
     MOONSHOTAI_KIMI_K3: Final[BedrockModel]
     MOONSHOTAI_KIMI_K3_1: Final[BedrockModel]
-    MOONSHOT_KIMI_K2_THINKING: Final[BedrockModel]
     NVIDIA_NEMOTRON_NANO_12B: Final[BedrockModel]
     NVIDIA_NEMOTRON_NANO_3_30B: Final[BedrockModel]
     NVIDIA_NEMOTRON_NANO_9B: Final[BedrockModel]
@@ -301,19 +300,6 @@ class RuntimeModels:
     QWEN_QWEN3_CODER_NEXT: Final[BedrockModel]
     QWEN_QWEN3_NEXT_80B_A3B: Final[BedrockModel]
     QWEN_QWEN3_VL_235B_A22B: Final[BedrockModel]
-    STABILITY_STABLE_CONSERVATIVE_UPSCALE: Final[BedrockModel]
-    STABILITY_STABLE_CREATIVE_UPSCALE: Final[BedrockModel]
-    STABILITY_STABLE_FAST_UPSCALE: Final[BedrockModel]
-    STABILITY_STABLE_IMAGE_CONTROL_SKETCH: Final[BedrockModel]
-    STABILITY_STABLE_IMAGE_CONTROL_STRUCTURE: Final[BedrockModel]
-    STABILITY_STABLE_IMAGE_ERASE_OBJECT: Final[BedrockModel]
-    STABILITY_STABLE_IMAGE_INPAINT: Final[BedrockModel]
-    STABILITY_STABLE_IMAGE_REMOVE_BACKGROUND: Final[BedrockModel]
-    STABILITY_STABLE_IMAGE_SEARCH_RECOLOR: Final[BedrockModel]
-    STABILITY_STABLE_IMAGE_SEARCH_REPLACE: Final[BedrockModel]
-    STABILITY_STABLE_IMAGE_STYLE_GUIDE: Final[BedrockModel]
-    STABILITY_STABLE_OUTPAINT: Final[BedrockModel]
-    STABILITY_STABLE_STYLE_TRANSFER: Final[BedrockModel]
     TWELVELABS_PEGASUS_1_5: Final[BedrockModel]
     WRITER_PALMYRA_VISION_7B: Final[BedrockModel]
     XAI_GROK_4_6: Final[BedrockModel]
@@ -336,9 +322,23 @@ class RuntimeModels:
     META_LLAMA4_SCOUT_17B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'meta.llama4-scout-17b-instruct-v1:0' has LEGACY status
     MISTRAL_MISTRAL_7B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'mistral.mistral-7b-instruct-v0:2' has LEGACY status
     MISTRAL_MIXTRAL_8X7B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'mistral.mixtral-8x7b-instruct-v0:1' has LEGACY status
+    MOONSHOT_KIMI_K2_THINKING: Final[BedrockModel]  # deprecated: Model 'moonshot.kimi-k2-thinking' has LEGACY status
     STABILITY_SD3_5_LARGE: Final[BedrockModel]  # deprecated: Model 'stability.sd3-5-large-v1:0' has LEGACY status
+    STABILITY_STABLE_CONSERVATIVE_UPSCALE: Final[BedrockModel]  # deprecated: Model 'stability.stable-conservative-upscale-v1:0' has LEGACY status
+    STABILITY_STABLE_CREATIVE_UPSCALE: Final[BedrockModel]  # deprecated: Model 'stability.stable-creative-upscale-v1:0' has LEGACY status
+    STABILITY_STABLE_FAST_UPSCALE: Final[BedrockModel]  # deprecated: Model 'stability.stable-fast-upscale-v1:0' has LEGACY status
+    STABILITY_STABLE_IMAGE_CONTROL_SKETCH: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-control-sketch-v1:0' has LEGACY status
+    STABILITY_STABLE_IMAGE_CONTROL_STRUCTURE: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-control-structure-v1:0' has LEGACY status
     STABILITY_STABLE_IMAGE_CORE: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-core-v1:1' has LEGACY status
+    STABILITY_STABLE_IMAGE_ERASE_OBJECT: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-erase-object-v1:0' has LEGACY status
+    STABILITY_STABLE_IMAGE_INPAINT: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-inpaint-v1:0' has LEGACY status
+    STABILITY_STABLE_IMAGE_REMOVE_BACKGROUND: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-remove-background-v1:0' has LEGACY status
+    STABILITY_STABLE_IMAGE_SEARCH_RECOLOR: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-search-recolor-v1:0' has LEGACY status
+    STABILITY_STABLE_IMAGE_SEARCH_REPLACE: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-search-replace-v1:0' has LEGACY status
+    STABILITY_STABLE_IMAGE_STYLE_GUIDE: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-style-guide-v1:0' has LEGACY status
     STABILITY_STABLE_IMAGE_ULTRA: Final[BedrockModel]  # deprecated: Model 'stability.stable-image-ultra-v1:1' has LEGACY status
+    STABILITY_STABLE_OUTPAINT: Final[BedrockModel]  # deprecated: Model 'stability.stable-outpaint-v1:0' has LEGACY status
+    STABILITY_STABLE_STYLE_TRANSFER: Final[BedrockModel]  # deprecated: Model 'stability.stable-style-transfer-v1:0' has LEGACY status
     TWELVELABS_MARENGO_EMBED_3_0: Final[BedrockModel]  # deprecated: Model 'twelvelabs.marengo-embed-3-0-v1:0' has LEGACY status
     TWELVELABS_PEGASUS_1_2: Final[BedrockModel]  # deprecated: Model 'twelvelabs.pegasus-1-2-v1:0' has LEGACY status
     WRITER_PALMYRA_X4: Final[BedrockModel]  # deprecated: Model 'writer.palmyra-x4-v1:0' has LEGACY status

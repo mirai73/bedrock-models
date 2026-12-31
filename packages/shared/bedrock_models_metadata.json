@@ -213,7 +213,7 @@
     "last_changed": "2026-11-06"
   },
   "moonshot.kimi-k2-thinking": {
-    "last_changed": "2026-06-20"
+    "last_changed": "2026-12-31"
   },
   "moonshotai.kimi-k2-thinking": {
     "last_changed": "2026-09-23"
@@ -345,49 +345,49 @@
     "last_changed": "2026-11-21"
   },
   "stability.stable-conservative-upscale-v1:0": {
-    "last_changed": "2026-06-20"
+    "last_changed": "2026-12-31"
   },
   "stability.stable-creative-upscale-v1:0": {
-    "last_changed": "2026-06-20"
+    "last_changed": "2026-12-31"
   },
   "stability.stable-fast-upscale-v1:0": {
-    "last_changed": "2026-06-20"
+    "last_changed": "2026-12-31"
   },
   "stability.stable-image-control-sketch-v1:0": {
-    "last_changed": "2026-06-20"
+    "last_changed": "2026-12-31"
   },
   "stability.stable-image-control-structure-v1:0": {
-    "last_changed": "2026-06-20"
+    "last_changed": "2026-12-31"
   },
   "stability.stable-image-core-v1:1": {
     "last_changed": "2026-11-21"
   },
   "stability.stable-image-erase-object-v1:0": {
-    "last_changed": "2026-06-20"
+    "last_changed": "2026-12-31"
   },
   "stability.stable-image-inpaint-v1:0": {
-    "last_changed": "2026-06-20"
+    "last_changed": "2026-12-31"
   },
   "stability.stable-image-remove-background-v1:0": {
-    "last_changed": "2026-06-20"
+    "last_changed": "2026-12-31"
   },
   "stability.stable-image-search-recolor-v1:0": {
-    "last_changed": "2026-06-20"
+    "last_changed": "2026-12-31"
   },
   "stability.stable-image-search-replace-v1:0": {
-    "last_changed": "2026-06-20"
+    "last_changed": "2026-12-31"
   },
   "stability.stable-image-style-guide-v1:0": {
-    "last_changed": "2026-06-20"
+    "last_changed": "2026-12-31"
   },
   "stability.stable-image-ultra-v1:1": {
     "last_changed": "2026-11-21"
   },
   "stability.stable-outpaint-v1:0": {
-    "last_changed": "2026-06-20"
+    "last_changed": "2026-12-31"
   },
   "stability.stable-style-transfer-v1:0": {
-    "last_changed": "2026-06-20"
+    "last_changed": "2026-12-31"
   },
   "twelvelabs.marengo-embed-3-0-v1:0": {
     "last_changed": "2026-10-15"

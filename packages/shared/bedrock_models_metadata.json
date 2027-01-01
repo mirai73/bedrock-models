@@ -111,7 +111,7 @@
     "last_changed": "2026-11-14"
   },
   "deepseek.v3-v1:0": {
-    "last_changed": "2026-06-20"
+    "last_changed": "2027-01-01"
   },
   "deepseek.v3.1": {
     "last_changed": "2026-09-23"
@@ -120,13 +120,13 @@
     "last_changed": "2026-09-23"
   },
   "google.gemma-3-12b-it": {
-    "last_changed": "2026-11-06"
+    "last_changed": "2027-01-01"
   },
   "google.gemma-3-27b-it": {
-    "last_changed": "2026-11-06"
+    "last_changed": "2027-01-01"
   },
   "google.gemma-3-4b-it": {
-    "last_changed": "2026-11-06"
+    "last_changed": "2027-01-01"
   },
   "google.gemma-4-26b-a4b": {
     "last_changed": "2026-07-01"
@@ -162,28 +162,28 @@
     "last_changed": "2026-11-14"
   },
   "minimax.minimax-m2": {
-    "last_changed": "2026-11-06"
+    "last_changed": "2027-01-01"
   },
   "minimax.minimax-m2.1": {
-    "last_changed": "2026-11-06"
+    "last_changed": "2027-01-01"
   },
   "minimax.minimax-m2.5": {
     "last_changed": "2026-11-06"
   },
   "mistral.devstral-2-123b": {
-    "last_changed": "2026-11-06"
+    "last_changed": "2027-01-01"
   },
   "mistral.magistral-small-2509": {
     "last_changed": "2026-11-06"
   },
   "mistral.ministral-3-14b-instruct": {
-    "last_changed": "2026-11-06"
+    "last_changed": "2027-01-01"
   },
   "mistral.ministral-3-3b-instruct": {
-    "last_changed": "2026-11-06"
+    "last_changed": "2027-01-01"
   },
   "mistral.ministral-3-8b-instruct": {
-    "last_changed": "2026-11-06"
+    "last_changed": "2027-01-01"
   },
   "mistral.mistral-7b-instruct-v0:2": {
     "last_changed": "2026-11-14"
@@ -207,10 +207,10 @@
     "last_changed": "2026-06-20"
   },
   "mistral.voxtral-mini-3b-2507": {
-    "last_changed": "2026-11-06"
+    "last_changed": "2027-01-01"
   },
   "mistral.voxtral-small-24b-2507": {
-    "last_changed": "2026-11-06"
+    "last_changed": "2027-01-01"
   },
   "moonshot.kimi-k2-thinking": {
     "last_changed": "2026-12-31"
@@ -219,7 +219,7 @@
     "last_changed": "2026-09-23"
   },
   "moonshotai.kimi-k2.5": {
-    "last_changed": "2026-09-23"
+    "last_changed": "2027-01-01"
   },
   "moonshotai.kimi-k3": {
     "last_changed": "2026-10-18"
@@ -227,14 +227,17 @@
   "moonshotai.kimi-k3.1": {
     "last_changed": "2026-11-07"
   },
+  "moonshotai.kimi-k3.2-flash": {
+    "last_changed": "2027-01-01"
+  },
   "nvidia.nemotron-nano-12b-v2": {
-    "last_changed": "2026-11-06"
+    "last_changed": "2027-01-01"
   },
   "nvidia.nemotron-nano-3-30b": {
     "last_changed": "2026-11-06"
   },
   "nvidia.nemotron-nano-9b-v2": {
-    "last_changed": "2026-11-06"
+    "last_changed": "2027-01-01"
   },
   "nvidia.nemotron-super-3-120b": {
     "last_changed": "2026-11-06"
@@ -318,13 +321,13 @@
     "last_changed": "2026-11-06"
   },
   "qwen.qwen3-coder-30b-a3b-v1:0": {
-    "last_changed": "2026-06-20"
+    "last_changed": "2027-01-01"
   },
   "qwen.qwen3-coder-480b-a35b-instruct": {
     "last_changed": "2026-09-23"
   },
   "qwen.qwen3-coder-480b-a35b-v1:0": {
-    "last_changed": "2026-06-20"
+    "last_changed": "2027-01-01"
   },
   "qwen.qwen3-coder-next": {
     "last_changed": "2026-11-06"
@@ -420,13 +423,13 @@
     "last_changed": "2026-11-06"
   },
   "zai.glm-4.7": {
-    "last_changed": "2026-09-23"
+    "last_changed": "2027-01-01"
   },
   "zai.glm-4.7-flash": {
-    "last_changed": "2026-11-06"
+    "last_changed": "2027-01-01"
   },
   "zai.glm-5": {
-    "last_changed": "2026-09-23"
+    "last_changed": "2027-01-01"
   },
   "zai.glm-5.3": {
     "last_changed": "2026-10-07"

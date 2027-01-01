@@ -38,38 +38,24 @@ class Models:
     COHERE_EMBED_ENGLISH: Final[BedrockModel]
     COHERE_EMBED_MULTILINGUAL: Final[BedrockModel]
     COHERE_RERANK: Final[BedrockModel]
-    DEEPSEEK_V3: Final[BedrockModel]
     DEEPSEEK_V3_1: Final[BedrockModel]
     DEEPSEEK_V3_2: Final[BedrockModel]
-    GOOGLE_GEMMA_3_12B_IT: Final[BedrockModel]
-    GOOGLE_GEMMA_3_27B_IT: Final[BedrockModel]
-    GOOGLE_GEMMA_3_4B_IT: Final[BedrockModel]
     GOOGLE_GEMMA_4_26B_A4B: Final[BedrockModel]
     GOOGLE_GEMMA_4_31B: Final[BedrockModel]
     GOOGLE_GEMMA_4_E2B: Final[BedrockModel]
     LUMA_RAY: Final[BedrockModel]
-    MINIMAX_MINIMAX_M2: Final[BedrockModel]
-    MINIMAX_MINIMAX_M2_1: Final[BedrockModel]
     MINIMAX_MINIMAX_M2_5: Final[BedrockModel]
-    MISTRAL_DEVSTRAL_2_123B: Final[BedrockModel]
     MISTRAL_MAGISTRAL_SMALL_2509: Final[BedrockModel]
-    MISTRAL_MINISTRAL_3_14B_INSTRUCT: Final[BedrockModel]
-    MISTRAL_MINISTRAL_3_3B_INSTRUCT: Final[BedrockModel]
-    MISTRAL_MINISTRAL_3_8B_INSTRUCT: Final[BedrockModel]
     MISTRAL_MISTRAL_LARGE_2402: Final[BedrockModel]
     MISTRAL_MISTRAL_LARGE_2407: Final[BedrockModel]
     MISTRAL_MISTRAL_LARGE_3_675B_INSTRUCT: Final[BedrockModel]
     MISTRAL_MISTRAL_SMALL_2402: Final[BedrockModel]
     MISTRAL_PIXTRAL_LARGE_2502: Final[BedrockModel]
-    MISTRAL_VOXTRAL_MINI_3B_2507: Final[BedrockModel]
-    MISTRAL_VOXTRAL_SMALL_24B_2507: Final[BedrockModel]
-    MOONSHOTAI_KIMI_K2_5: Final[BedrockModel]
     MOONSHOTAI_KIMI_K2_THINKING: Final[BedrockModel]
     MOONSHOTAI_KIMI_K3: Final[BedrockModel]
     MOONSHOTAI_KIMI_K3_1: Final[BedrockModel]
-    NVIDIA_NEMOTRON_NANO_12B: Final[BedrockModel]
+    MOONSHOTAI_KIMI_K3_2_FLASH: Final[BedrockModel]
     NVIDIA_NEMOTRON_NANO_3_30B: Final[BedrockModel]
-    NVIDIA_NEMOTRON_NANO_9B: Final[BedrockModel]
     NVIDIA_NEMOTRON_SUPER_3_120B: Final[BedrockModel]
     OPENAI_GPT_5_4: Final[BedrockModel]
     OPENAI_GPT_5_4_2026_03_05: Final[BedrockModel]
@@ -92,9 +78,7 @@ class Models:
     OPENAI_GPT_OSS_SAFEGUARD_20B: Final[BedrockModel]
     QWEN_QWEN3_235B_A22B_2507: Final[BedrockModel]
     QWEN_QWEN3_32B: Final[BedrockModel]
-    QWEN_QWEN3_CODER_30B_A3B: Final[BedrockModel]
     QWEN_QWEN3_CODER_30B_A3B_INSTRUCT: Final[BedrockModel]
-    QWEN_QWEN3_CODER_480B_A35B: Final[BedrockModel]
     QWEN_QWEN3_CODER_480B_A35B_INSTRUCT: Final[BedrockModel]
     QWEN_QWEN3_CODER_NEXT: Final[BedrockModel]
     QWEN_QWEN3_NEXT_80B_A3B: Final[BedrockModel]
@@ -107,15 +91,16 @@ class Models:
     XAI_GROK_4_6: Final[BedrockModel]
     XAI_GROK_4_7: Final[BedrockModel]
     ZAI_GLM_4_6: Final[BedrockModel]
-    ZAI_GLM_4_7: Final[BedrockModel]
-    ZAI_GLM_4_7_FLASH: Final[BedrockModel]
-    ZAI_GLM_5: Final[BedrockModel]
     ZAI_GLM_5_3: Final[BedrockModel]
     ZAI_GLM_5_4: Final[BedrockModel]
     ANTHROPIC_CLAUDE_OPUS_4_1_20250805: Final[BedrockModel]  # deprecated: Model 'anthropic.claude-opus-4-1-20250805-v1:0' has LEGACY status
     ANTHROPIC_CLAUDE_OPUS_4_5_20251101: Final[BedrockModel]  # deprecated: Model 'anthropic.claude-opus-4-5-20251101-v1:0' has LEGACY status
     ANTHROPIC_CLAUDE_SONNET_4_5_20250929: Final[BedrockModel]  # deprecated: Model 'anthropic.claude-sonnet-4-5-20250929-v1:0' has LEGACY status
     DEEPSEEK_R1: Final[BedrockModel]  # deprecated: Model 'deepseek.r1-v1:0' has LEGACY status
+    DEEPSEEK_V3: Final[BedrockModel]  # deprecated: Model 'deepseek.v3-v1:0' has LEGACY status
+    GOOGLE_GEMMA_3_12B_IT: Final[BedrockModel]  # deprecated: Model 'google.gemma-3-12b-it' has LEGACY status
+    GOOGLE_GEMMA_3_27B_IT: Final[BedrockModel]  # deprecated: Model 'google.gemma-3-27b-it' has LEGACY status
+    GOOGLE_GEMMA_3_4B_IT: Final[BedrockModel]  # deprecated: Model 'google.gemma-3-4b-it' has LEGACY status
     META_LLAMA3_1_70B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'meta.llama3-1-70b-instruct-v1:0' has LEGACY status
     META_LLAMA3_1_8B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'meta.llama3-1-8b-instruct-v1:0' has LEGACY status
     META_LLAMA3_3_70B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'meta.llama3-3-70b-instruct-v1:0' has LEGACY status
@@ -123,9 +108,22 @@ class Models:
     META_LLAMA3_8B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'meta.llama3-8b-instruct-v1:0' has LEGACY status
     META_LLAMA4_MAVERICK_17B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'meta.llama4-maverick-17b-instruct-v1:0' has LEGACY status
     META_LLAMA4_SCOUT_17B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'meta.llama4-scout-17b-instruct-v1:0' has LEGACY status
+    MINIMAX_MINIMAX_M2: Final[BedrockModel]  # deprecated: Model 'minimax.minimax-m2' has LEGACY status
+    MINIMAX_MINIMAX_M2_1: Final[BedrockModel]  # deprecated: Model 'minimax.minimax-m2.1' has LEGACY status
+    MISTRAL_DEVSTRAL_2_123B: Final[BedrockModel]  # deprecated: Model 'mistral.devstral-2-123b' has LEGACY status
+    MISTRAL_MINISTRAL_3_14B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'mistral.ministral-3-14b-instruct' has LEGACY status
+    MISTRAL_MINISTRAL_3_3B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'mistral.ministral-3-3b-instruct' has LEGACY status
+    MISTRAL_MINISTRAL_3_8B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'mistral.ministral-3-8b-instruct' has LEGACY status
     MISTRAL_MISTRAL_7B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'mistral.mistral-7b-instruct-v0:2' has LEGACY status
     MISTRAL_MIXTRAL_8X7B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'mistral.mixtral-8x7b-instruct-v0:1' has LEGACY status
+    MISTRAL_VOXTRAL_MINI_3B_2507: Final[BedrockModel]  # deprecated: Model 'mistral.voxtral-mini-3b-2507' has LEGACY status
+    MISTRAL_VOXTRAL_SMALL_24B_2507: Final[BedrockModel]  # deprecated: Model 'mistral.voxtral-small-24b-2507' has LEGACY status
+    MOONSHOTAI_KIMI_K2_5: Final[BedrockModel]  # deprecated: Model 'moonshotai.kimi-k2.5' has LEGACY status
     MOONSHOT_KIMI_K2_THINKING: Final[BedrockModel]  # deprecated: Model 'moonshot.kimi-k2-thinking' has LEGACY status
+    NVIDIA_NEMOTRON_NANO_12B: Final[BedrockModel]  # deprecated: Model 'nvidia.nemotron-nano-12b-v2' has LEGACY status
+    NVIDIA_NEMOTRON_NANO_9B: Final[BedrockModel]  # deprecated: Model 'nvidia.nemotron-nano-9b-v2' has LEGACY status
+    QWEN_QWEN3_CODER_30B_A3B: Final[BedrockModel]  # deprecated: Model 'qwen.qwen3-coder-30b-a3b-v1:0' has LEGACY status
+    QWEN_QWEN3_CODER_480B_A35B: Final[BedrockModel]  # deprecated: Model 'qwen.qwen3-coder-480b-a35b-v1:0' has LEGACY status
     STABILITY_SD3_5_LARGE: Final[BedrockModel]  # deprecated: Model 'stability.sd3-5-large-v1:0' has LEGACY status
     STABILITY_STABLE_CONSERVATIVE_UPSCALE: Final[BedrockModel]  # deprecated: Model 'stability.stable-conservative-upscale-v1:0' has LEGACY status
     STABILITY_STABLE_CREATIVE_UPSCALE: Final[BedrockModel]  # deprecated: Model 'stability.stable-creative-upscale-v1:0' has LEGACY status
@@ -146,6 +144,9 @@ class Models:
     TWELVELABS_PEGASUS_1_2: Final[BedrockModel]  # deprecated: Model 'twelvelabs.pegasus-1-2-v1:0' has LEGACY status
     WRITER_PALMYRA_X4: Final[BedrockModel]  # deprecated: Model 'writer.palmyra-x4-v1:0' has LEGACY status
     WRITER_PALMYRA_X5: Final[BedrockModel]  # deprecated: Model 'writer.palmyra-x5-v1:0' has LEGACY status
+    ZAI_GLM_4_7: Final[BedrockModel]  # deprecated: Model 'zai.glm-4.7' has LEGACY status
+    ZAI_GLM_4_7_FLASH: Final[BedrockModel]  # deprecated: Model 'zai.glm-4.7-flash' has LEGACY status
+    ZAI_GLM_5: Final[BedrockModel]  # deprecated: Model 'zai.glm-5' has LEGACY status
 
 class MantleModels:
 
@@ -158,28 +159,14 @@ class MantleModels:
     ANTHROPIC_CLAUDE_SONNET_5: Final[BedrockModel]
     DEEPSEEK_V3_1: Final[BedrockModel]
     DEEPSEEK_V3_2: Final[BedrockModel]
-    GOOGLE_GEMMA_3_12B_IT: Final[BedrockModel]
-    GOOGLE_GEMMA_3_27B_IT: Final[BedrockModel]
-    GOOGLE_GEMMA_3_4B_IT: Final[BedrockModel]
     GOOGLE_GEMMA_4_26B_A4B: Final[BedrockModel]
     GOOGLE_GEMMA_4_31B: Final[BedrockModel]
     GOOGLE_GEMMA_4_E2B: Final[BedrockModel]
-    MINIMAX_MINIMAX_M2: Final[BedrockModel]
-    MINIMAX_MINIMAX_M2_1: Final[BedrockModel]
     MINIMAX_MINIMAX_M2_5: Final[BedrockModel]
-    MISTRAL_DEVSTRAL_2_123B: Final[BedrockModel]
     MISTRAL_MAGISTRAL_SMALL_2509: Final[BedrockModel]
-    MISTRAL_MINISTRAL_3_14B_INSTRUCT: Final[BedrockModel]
-    MISTRAL_MINISTRAL_3_3B_INSTRUCT: Final[BedrockModel]
-    MISTRAL_MINISTRAL_3_8B_INSTRUCT: Final[BedrockModel]
     MISTRAL_MISTRAL_LARGE_3_675B_INSTRUCT: Final[BedrockModel]
-    MISTRAL_VOXTRAL_MINI_3B_2507: Final[BedrockModel]
-    MISTRAL_VOXTRAL_SMALL_24B_2507: Final[BedrockModel]
-    MOONSHOTAI_KIMI_K2_5: Final[BedrockModel]
     MOONSHOTAI_KIMI_K2_THINKING: Final[BedrockModel]
-    NVIDIA_NEMOTRON_NANO_12B: Final[BedrockModel]
     NVIDIA_NEMOTRON_NANO_3_30B: Final[BedrockModel]
-    NVIDIA_NEMOTRON_NANO_9B: Final[BedrockModel]
     NVIDIA_NEMOTRON_SUPER_3_120B: Final[BedrockModel]
     OPENAI_GPT_5_4: Final[BedrockModel]
     OPENAI_GPT_5_4_2026_03_05: Final[BedrockModel]
@@ -211,9 +198,23 @@ class MantleModels:
     XAI_GROK_4_3: Final[BedrockModel]
     XAI_GROK_4_6: Final[BedrockModel]
     ZAI_GLM_4_6: Final[BedrockModel]
-    ZAI_GLM_4_7: Final[BedrockModel]
-    ZAI_GLM_4_7_FLASH: Final[BedrockModel]
-    ZAI_GLM_5: Final[BedrockModel]
+    GOOGLE_GEMMA_3_12B_IT: Final[BedrockModel]  # deprecated: Model 'google.gemma-3-12b-it' has LEGACY status
+    GOOGLE_GEMMA_3_27B_IT: Final[BedrockModel]  # deprecated: Model 'google.gemma-3-27b-it' has LEGACY status
+    GOOGLE_GEMMA_3_4B_IT: Final[BedrockModel]  # deprecated: Model 'google.gemma-3-4b-it' has LEGACY status
+    MINIMAX_MINIMAX_M2: Final[BedrockModel]  # deprecated: Model 'minimax.minimax-m2' has LEGACY status
+    MINIMAX_MINIMAX_M2_1: Final[BedrockModel]  # deprecated: Model 'minimax.minimax-m2.1' has LEGACY status
+    MISTRAL_DEVSTRAL_2_123B: Final[BedrockModel]  # deprecated: Model 'mistral.devstral-2-123b' has LEGACY status
+    MISTRAL_MINISTRAL_3_14B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'mistral.ministral-3-14b-instruct' has LEGACY status
+    MISTRAL_MINISTRAL_3_3B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'mistral.ministral-3-3b-instruct' has LEGACY status
+    MISTRAL_MINISTRAL_3_8B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'mistral.ministral-3-8b-instruct' has LEGACY status
+    MISTRAL_VOXTRAL_MINI_3B_2507: Final[BedrockModel]  # deprecated: Model 'mistral.voxtral-mini-3b-2507' has LEGACY status
+    MISTRAL_VOXTRAL_SMALL_24B_2507: Final[BedrockModel]  # deprecated: Model 'mistral.voxtral-small-24b-2507' has LEGACY status
+    MOONSHOTAI_KIMI_K2_5: Final[BedrockModel]  # deprecated: Model 'moonshotai.kimi-k2.5' has LEGACY status
+    NVIDIA_NEMOTRON_NANO_12B: Final[BedrockModel]  # deprecated: Model 'nvidia.nemotron-nano-12b-v2' has LEGACY status
+    NVIDIA_NEMOTRON_NANO_9B: Final[BedrockModel]  # deprecated: Model 'nvidia.nemotron-nano-9b-v2' has LEGACY status
+    ZAI_GLM_4_7: Final[BedrockModel]  # deprecated: Model 'zai.glm-4.7' has LEGACY status
+    ZAI_GLM_4_7_FLASH: Final[BedrockModel]  # deprecated: Model 'zai.glm-4.7-flash' has LEGACY status
+    ZAI_GLM_5: Final[BedrockModel]  # deprecated: Model 'zai.glm-5' has LEGACY status
 
 class RuntimeModels:
 
@@ -248,33 +249,19 @@ class RuntimeModels:
     COHERE_EMBED_ENGLISH: Final[BedrockModel]
     COHERE_EMBED_MULTILINGUAL: Final[BedrockModel]
     COHERE_RERANK: Final[BedrockModel]
-    DEEPSEEK_V3: Final[BedrockModel]
     DEEPSEEK_V3_2: Final[BedrockModel]
-    GOOGLE_GEMMA_3_12B_IT: Final[BedrockModel]
-    GOOGLE_GEMMA_3_27B_IT: Final[BedrockModel]
-    GOOGLE_GEMMA_3_4B_IT: Final[BedrockModel]
     LUMA_RAY: Final[BedrockModel]
-    MINIMAX_MINIMAX_M2: Final[BedrockModel]
-    MINIMAX_MINIMAX_M2_1: Final[BedrockModel]
     MINIMAX_MINIMAX_M2_5: Final[BedrockModel]
-    MISTRAL_DEVSTRAL_2_123B: Final[BedrockModel]
     MISTRAL_MAGISTRAL_SMALL_2509: Final[BedrockModel]
-    MISTRAL_MINISTRAL_3_14B_INSTRUCT: Final[BedrockModel]
-    MISTRAL_MINISTRAL_3_3B_INSTRUCT: Final[BedrockModel]
-    MISTRAL_MINISTRAL_3_8B_INSTRUCT: Final[BedrockModel]
     MISTRAL_MISTRAL_LARGE_2402: Final[BedrockModel]
     MISTRAL_MISTRAL_LARGE_2407: Final[BedrockModel]
     MISTRAL_MISTRAL_LARGE_3_675B_INSTRUCT: Final[BedrockModel]
     MISTRAL_MISTRAL_SMALL_2402: Final[BedrockModel]
     MISTRAL_PIXTRAL_LARGE_2502: Final[BedrockModel]
-    MISTRAL_VOXTRAL_MINI_3B_2507: Final[BedrockModel]
-    MISTRAL_VOXTRAL_SMALL_24B_2507: Final[BedrockModel]
-    MOONSHOTAI_KIMI_K2_5: Final[BedrockModel]
     MOONSHOTAI_KIMI_K3: Final[BedrockModel]
     MOONSHOTAI_KIMI_K3_1: Final[BedrockModel]
-    NVIDIA_NEMOTRON_NANO_12B: Final[BedrockModel]
+    MOONSHOTAI_KIMI_K3_2_FLASH: Final[BedrockModel]
     NVIDIA_NEMOTRON_NANO_3_30B: Final[BedrockModel]
-    NVIDIA_NEMOTRON_NANO_9B: Final[BedrockModel]
     NVIDIA_NEMOTRON_SUPER_3_120B: Final[BedrockModel]
     OPENAI_GPT_5_4: Final[BedrockModel]
     OPENAI_GPT_5_5: Final[BedrockModel]
@@ -295,8 +282,6 @@ class RuntimeModels:
     OPENAI_GPT_OSS_SAFEGUARD_20B: Final[BedrockModel]
     QWEN_QWEN3_235B_A22B_2507: Final[BedrockModel]
     QWEN_QWEN3_32B: Final[BedrockModel]
-    QWEN_QWEN3_CODER_30B_A3B: Final[BedrockModel]
-    QWEN_QWEN3_CODER_480B_A35B: Final[BedrockModel]
     QWEN_QWEN3_CODER_NEXT: Final[BedrockModel]
     QWEN_QWEN3_NEXT_80B_A3B: Final[BedrockModel]
     QWEN_QWEN3_VL_235B_A22B: Final[BedrockModel]
@@ -304,15 +289,16 @@ class RuntimeModels:
     WRITER_PALMYRA_VISION_7B: Final[BedrockModel]
     XAI_GROK_4_6: Final[BedrockModel]
     XAI_GROK_4_7: Final[BedrockModel]
-    ZAI_GLM_4_7: Final[BedrockModel]
-    ZAI_GLM_4_7_FLASH: Final[BedrockModel]
-    ZAI_GLM_5: Final[BedrockModel]
     ZAI_GLM_5_3: Final[BedrockModel]
     ZAI_GLM_5_4: Final[BedrockModel]
     ANTHROPIC_CLAUDE_OPUS_4_1_20250805: Final[BedrockModel]  # deprecated: Model 'anthropic.claude-opus-4-1-20250805-v1:0' has LEGACY status
     ANTHROPIC_CLAUDE_OPUS_4_5_20251101: Final[BedrockModel]  # deprecated: Model 'anthropic.claude-opus-4-5-20251101-v1:0' has LEGACY status
     ANTHROPIC_CLAUDE_SONNET_4_5_20250929: Final[BedrockModel]  # deprecated: Model 'anthropic.claude-sonnet-4-5-20250929-v1:0' has LEGACY status
     DEEPSEEK_R1: Final[BedrockModel]  # deprecated: Model 'deepseek.r1-v1:0' has LEGACY status
+    DEEPSEEK_V3: Final[BedrockModel]  # deprecated: Model 'deepseek.v3-v1:0' has LEGACY status
+    GOOGLE_GEMMA_3_12B_IT: Final[BedrockModel]  # deprecated: Model 'google.gemma-3-12b-it' has LEGACY status
+    GOOGLE_GEMMA_3_27B_IT: Final[BedrockModel]  # deprecated: Model 'google.gemma-3-27b-it' has LEGACY status
+    GOOGLE_GEMMA_3_4B_IT: Final[BedrockModel]  # deprecated: Model 'google.gemma-3-4b-it' has LEGACY status
     META_LLAMA3_1_70B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'meta.llama3-1-70b-instruct-v1:0' has LEGACY status
     META_LLAMA3_1_8B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'meta.llama3-1-8b-instruct-v1:0' has LEGACY status
     META_LLAMA3_3_70B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'meta.llama3-3-70b-instruct-v1:0' has LEGACY status
@@ -320,9 +306,22 @@ class RuntimeModels:
     META_LLAMA3_8B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'meta.llama3-8b-instruct-v1:0' has LEGACY status
     META_LLAMA4_MAVERICK_17B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'meta.llama4-maverick-17b-instruct-v1:0' has LEGACY status
     META_LLAMA4_SCOUT_17B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'meta.llama4-scout-17b-instruct-v1:0' has LEGACY status
+    MINIMAX_MINIMAX_M2: Final[BedrockModel]  # deprecated: Model 'minimax.minimax-m2' has LEGACY status
+    MINIMAX_MINIMAX_M2_1: Final[BedrockModel]  # deprecated: Model 'minimax.minimax-m2.1' has LEGACY status
+    MISTRAL_DEVSTRAL_2_123B: Final[BedrockModel]  # deprecated: Model 'mistral.devstral-2-123b' has LEGACY status
+    MISTRAL_MINISTRAL_3_14B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'mistral.ministral-3-14b-instruct' has LEGACY status
+    MISTRAL_MINISTRAL_3_3B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'mistral.ministral-3-3b-instruct' has LEGACY status
+    MISTRAL_MINISTRAL_3_8B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'mistral.ministral-3-8b-instruct' has LEGACY status
     MISTRAL_MISTRAL_7B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'mistral.mistral-7b-instruct-v0:2' has LEGACY status
     MISTRAL_MIXTRAL_8X7B_INSTRUCT: Final[BedrockModel]  # deprecated: Model 'mistral.mixtral-8x7b-instruct-v0:1' has LEGACY status
+    MISTRAL_VOXTRAL_MINI_3B_2507: Final[BedrockModel]  # deprecated: Model 'mistral.voxtral-mini-3b-2507' has LEGACY status
+    MISTRAL_VOXTRAL_SMALL_24B_2507: Final[BedrockModel]  # deprecated: Model 'mistral.voxtral-small-24b-2507' has LEGACY status
+    MOONSHOTAI_KIMI_K2_5: Final[BedrockModel]  # deprecated: Model 'moonshotai.kimi-k2.5' has LEGACY status
     MOONSHOT_KIMI_K2_THINKING: Final[BedrockModel]  # deprecated: Model 'moonshot.kimi-k2-thinking' has LEGACY status
+    NVIDIA_NEMOTRON_NANO_12B: Final[BedrockModel]  # deprecated: Model 'nvidia.nemotron-nano-12b-v2' has LEGACY status
+    NVIDIA_NEMOTRON_NANO_9B: Final[BedrockModel]  # deprecated: Model 'nvidia.nemotron-nano-9b-v2' has LEGACY status
+    QWEN_QWEN3_CODER_30B_A3B: Final[BedrockModel]  # deprecated: Model 'qwen.qwen3-coder-30b-a3b-v1:0' has LEGACY status
+    QWEN_QWEN3_CODER_480B_A35B: Final[BedrockModel]  # deprecated: Model 'qwen.qwen3-coder-480b-a35b-v1:0' has LEGACY status
     STABILITY_SD3_5_LARGE: Final[BedrockModel]  # deprecated: Model 'stability.sd3-5-large-v1:0' has LEGACY status
     STABILITY_STABLE_CONSERVATIVE_UPSCALE: Final[BedrockModel]  # deprecated: Model 'stability.stable-conservative-upscale-v1:0' has LEGACY status
     STABILITY_STABLE_CREATIVE_UPSCALE: Final[BedrockModel]  # deprecated: Model 'stability.stable-creative-upscale-v1:0' has LEGACY status
@@ -343,3 +342,6 @@ class RuntimeModels:
     TWELVELABS_PEGASUS_1_2: Final[BedrockModel]  # deprecated: Model 'twelvelabs.pegasus-1-2-v1:0' has LEGACY status
     WRITER_PALMYRA_X4: Final[BedrockModel]  # deprecated: Model 'writer.palmyra-x4-v1:0' has LEGACY status
     WRITER_PALMYRA_X5: Final[BedrockModel]  # deprecated: Model 'writer.palmyra-x5-v1:0' has LEGACY status
+    ZAI_GLM_4_7: Final[BedrockModel]  # deprecated: Model 'zai.glm-4.7' has LEGACY status
+    ZAI_GLM_4_7_FLASH: Final[BedrockModel]  # deprecated: Model 'zai.glm-4.7-flash' has LEGACY status
+    ZAI_GLM_5: Final[BedrockModel]  # deprecated: Model 'zai.glm-5' has LEGACY status
